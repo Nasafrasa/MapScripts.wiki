@@ -8,3 +8,4 @@
 
 ## Assets
 [Map Scripts](AST.1)
+[Functions](AST.2)
