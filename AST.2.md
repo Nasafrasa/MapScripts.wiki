@@ -25,4 +25,13 @@ function hardRemove(lookup: rm.LOOKUP, id: Array<string>){
 };
 ```
 
+### animateTrack
+```ts
+function animateTrack(time: number, duration: number, track: rm.TrackValue, anim: (x: rm.AnimationInternals.AbstractAnimation) => void) {
+    const event = new rm.CustomEvent(time).animateTrack(track, duration);
+    anim(event.animate);
+    event.push(false);
+};
+```
+
 ## ReMapper 4.0.0
