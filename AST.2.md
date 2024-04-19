@@ -16,7 +16,7 @@ function softRemove(lookup: rm.LOOKUP, id: Array<string>){
 
 ### hardRemove
 ```ts
-export function hardRemove(lookup: rm.LOOKUP, id: Array<string>){
+function hardRemove(lookup: rm.LOOKUP, id: Array<string>){
     id.forEach((env) =>{
         const hR = new rm.Environment(env, lookup);
         hR.active = false;
