@@ -34,4 +34,16 @@ function animateTrack(time: number, duration: number, track: rm.TrackValue, anim
 };
 ```
 
+### laserMaker
+```ts
+function laserMaker(modelScenename: rm.ModelScene, lasers: number, environment: rm.Environment | rm.Geometry, type: number, name: string, scale?: rm.Vec3, anchor?: Vec3) {
+    const laserTracks: string[] = [];
+    const laserEnv = environment;
+    laserEnv.lightID = 101;
+    laserEnv.lightType = type;
+    for (let i = 1; i <= lasers; i++) laserTracks.push(name + `${i}`);
+    modelScenename.addPrimaryGroups(laserTracks, laserEnv, scale, anchor);
+}
+```
+
 ## ReMapper 4.0.0
