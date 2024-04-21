@@ -52,3 +52,21 @@ After we run our code now and refresh out map in Beat Saber, we should see that 
 
 <img src="https://github.com/Nasafrasa/MapScripts/assets/86539501/18870c8b-9331-4d7d-a2ee-85afb14d280f" width="400">
 
+## Extra stuffs
+
+### Material options
+
+There are many different materials you can make using chroma, here's a list of what you can do with materials:
+
+#### Material Shaders
+
+- `BTSPillar`
+- `BaseWater`
+- `BillieWater`
+- `InterscopeCar`
+- `InterscopeConcrete`
+- `Obstacle` - Broken
+- `OpaqueLight`
+- `Standard`
+- `TransparentLight`
+- `WaterfallMirror`
