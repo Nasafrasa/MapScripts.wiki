@@ -2,7 +2,7 @@
 
 I hope this tutorial clears everything up! (get it?)
 
-There are two ways of making fog, the **static way** and the **animated way**.
+I will be use ReMapper to demonstrate how to use fog.
 
 ## Static Fog
 
