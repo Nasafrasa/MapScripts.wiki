@@ -2,6 +2,7 @@
 
 ## ReMapper 3.1.4 Tutorials
 - [Importing Blender Environments](RM3.1)
+- [Making multiple materials using Blender](RM3.2)
 
 ## ReMapper 4.0.0 Tutorials
 - [Importing Blender Environments](RM4.1)
