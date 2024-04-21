@@ -37,12 +37,16 @@ map.geoMaterials["RedMaterial"] = { // Makes a material called "RedMaterial"
 
 Next to actually implement the material into the model, we can do this:
 ```ts
-//! This code goes in between where defined our scene (const scene) and where we make it (scene.static())
+//! This code goes in between where defined our scene (const scene) and where we make it (scene.static()), like this:
+
+const scene = new rm.ModelScene(new rm.Geometry("Cube"));
 
 scene.addPrimaryGroups(
     "RedCube", // This is where the material name from Blender goes!
     new rm.Geometry("Cube", "RedMaterial") // Makes that cube in blender, a new geometry object that is a cube, with the material we made above in our code, "RedMaterial"
 )
+
+scene.static("skrunkle");
 ```
 After we run our code now and refresh out map in Beat Saber, we should see that the one cube has changed!
 
